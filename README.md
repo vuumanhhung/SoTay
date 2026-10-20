@@ -101,3 +101,6 @@ Tài liệu Cloudflare dùng làm căn cứ:
 - [D1 migrations](https://developers.cloudflare.com/d1/reference/migrations/)
 - [Worker secrets](https://developers.cloudflare.com/workers/configuration/secrets/)
 - [Cấu hình Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/)
+
+### Copyright
+@hungdentutuonglai production - HungDenTuTuongLai Solutions
