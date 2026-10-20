@@ -103,4 +103,4 @@ Tài liệu Cloudflare dùng làm căn cứ:
 - [Cấu hình Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/)
 
 ### Copyright
-@hungdentutuonglai production - HungDenTuTuongLai Solutions
+© @hungdentutuonglai production - HungDenTuTuongLai Solutions
