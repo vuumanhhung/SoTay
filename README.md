@@ -102,5 +102,4 @@ Tài liệu Cloudflare dùng làm căn cứ:
 - [Worker secrets](https://developers.cloudflare.com/workers/configuration/secrets/)
 - [Cấu hình Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/)
 
-### Copyright
-© @hungdentutuonglai production - HungDenTuTuongLai Solutions
+@hungdentutuonglai production - HungDenTuTuongLai Solutions
