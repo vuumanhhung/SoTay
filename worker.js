@@ -85,7 +85,7 @@ function imageNode(url, alt = 'Ảnh ghi chú') {
  remove.addEventListener('click',() => { if (busy) return; wrapper.remove(); changed(); $('content').focus(); });
  wrapper.append(img,caption,remove); return wrapper;
 }
-function textFragment(text) { const fragment = document.createDocumentFragment(); text.replace(/\r\n?/g,'\n').replace(/[\u2028\u2029]/g,'\n').split('\n').forEach((line,i) => { if (i) fragment.append(document.createElement('br')); if (line) fragment.append(document.createTextNode(line)); }); return fragment; }
+function textFragment(text) { const normalized = text.replace(/\r\n?/g,'\n').replace(/[\u2028\u2029]/g,'\n'); const fragment = document.createDocumentFragment(); if (normalized) fragment.append(document.createTextNode(normalized)); return fragment; }
 function renderContent(text) {
  const fragment = document.createDocumentFragment(); let last = 0;
  for (const match of text.matchAll(imagePattern())) { fragment.append(textFragment(text.slice(last,match.index)),imageNode(match[2],match[1])); last = match.index + match[0].length; }
